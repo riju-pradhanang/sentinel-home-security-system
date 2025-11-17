@@ -1,0 +1,9 @@
+requests
+opencv-python
+face-recognition
+ultralytics
+numpy
+torch
+flask
+flask-cors
+scikit-learn
