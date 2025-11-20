@@ -1,4 +1,4 @@
-# Home Security System using Image Classification (Guarda)
+# Home Security System using Image Classification (SENTINEL)
 
 Lightweight, local-first home security system that combines Python ML (face recognition + YOLO),
 a Node.js middleware API, and a React dashboard for real-time alerts and camera interactions.
